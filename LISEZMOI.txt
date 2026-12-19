@@ -1,0 +1,9 @@
+1. Créez un compte gratuit sur github.com, puis un nouveau dépôt (repository) vide.
+2. Envoyez-y TOUT le contenu de ce dossier (bouton "Add file > Upload files"),
+   y compris le dossier caché .github.
+3. Onglet "Actions" > "Build IPA" > "Run workflow". Attendez ~5 minutes.
+4. Téléchargez l'artefact "CodeGen-ipa" (CodeGen.ipa) sur le PC.
+5. Installez Sideloadly (sideloadly.io) sur Windows + iTunes (version du site Apple),
+   branchez l'iPhone 8 en USB, glissez CodeGen.ipa, entrez votre Apple ID.
+6. Sur l'iPhone : Réglages > Général > Gestion des appareils > faire confiance à votre Apple ID.
+   (Avec un Apple ID gratuit, l'app expire après 7 jours : il suffit de la réinstaller.)
